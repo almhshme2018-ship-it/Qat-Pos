@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'dart:ui' as ui;
 import 'package:intl/intl.dart';
 
 void main() => runApp(const QatPosApp());
@@ -102,8 +103,7 @@ class _ShopHomeState extends State<ShopHome> {
       morePage(),
     ];
 
-    return Directionality(
-      textDirection: TextDirection.rtl,
+    return Directionality(textDirection: ui.TextDirection.rtl,
       child: Scaffold(
         appBar: AppBar(
           toolbarHeight: 62,
